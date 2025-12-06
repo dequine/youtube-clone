@@ -1,0 +1,70 @@
+.request-button{
+    background-color: black;
+    color: white;
+    border: none;
+    height: 36px;
+    width: 105px;
+  }
+  .add-button{
+    background-color: rgb(255,216,20);
+    color: black;
+    height: 32px;
+    border: none;
+    width: 160px;
+    border-radius: 16px;
+    font-size: 15px;
+  }
+  .sign-button{
+    background-color: rgb(46, 164, 79);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 90px;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  .get-button{
+    background-color: rgb(121, 82, 179);
+    color: white;
+    border: none;
+    height: 36px;
+    width: 100px;
+    font-weight: bold;
+    border-radius: 3px;
+  }
+  .download-button{
+    background-color:white;
+    color: rgb(108, 117, 125) ;
+    border-style: solid;
+    border-width: 1px;
+    border-color:  rgb(108, 117, 125);
+    height: 36px;
+    width: 100px;
+    font-weight: bold;
+    border-radius: 3px;
+    font-size: 15px;
+    margin-left: 8px;
+  }
+  .apply-button{
+    background-color: rgb(10, 102, 194);
+    color: white;
+    height: 46px;
+    width: 220px;
+    border: none;
+    border-radius: 23px;
+    font-weight: bold;
+    font-size: 15px;
+  }
+  .save-button{
+    background-color: white;
+    color: rgb(8, 0, 255);
+    border-style: solid;
+    border-color:  rgb(8, 0, 255);
+    border-width: 1px;
+    height: 46px;
+    width: 90px;
+    border-radius: 23px;
+    font-weight: bold;
+    font-size: 18px;
+    margin-left: 8px;
+  }

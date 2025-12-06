@@ -1,0 +1,13 @@
+  .first-design{
+      width: 200px;
+    }
+    .second-design{
+      width: 100px;
+      object-position: center;
+    }
+    .third-design{
+      width:100px;
+      height: 70px;
+      border: none;
+      border-radius: 35px;
+    }
